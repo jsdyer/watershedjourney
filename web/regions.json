@@ -1,0 +1,31 @@
+{
+  "bc": {
+    "name":"BC · Fraser & south coast",
+    "file":"bc",
+    "caption":"BC Freshwater Atlas · March 2026",
+    "pairs":[
+      ["Langley creeks","701648499","701653412"],
+      ["Pitt & Alouette","701595280","701627302"],
+      ["Across BC","703625501","703710353"],
+      ["Separate outlets","701648499","701652073"]
+    ]
+  },
+  "ns":{
+    "name":"NS · Halifax & central",
+    "file":"ns",
+    "caption":"Canadian Hydrospatial Network · November 2026",
+    "pairs":[
+      ["Sackville rivers","054b0c12-4bc7-4077-bcc0-bc19bbd4ea24","9d1eb5f6-0275-403a-8bab-19dc622f3d12"],
+      ["Two coasts","ff8fe1ca-caae-431f-b515-ee796e1df1da","9d1eb5f6-0275-403a-8bab-19dc622f3d12"]
+    ]
+  },
+  "nb":{
+    "name":"NB · Lower Saint John",
+    "file":"nb",
+    "caption":"Canadian Hydrospatial Network · November 2026",
+    "pairs":[
+      ["Kennebecasis & Salmon","ea6ef79c-1ad8-4746-b48c-d6550a96e2d8","d10950a2-7ae1-4d91-ab4f-6a0ac2f7bd3b"],
+      ["Bedford Brook","cf199e87-e234-4811-bbdd-464da19cb012","238ff9a5-1225-442e-a4c0-27f860816a3c"]
+    ]
+  }
+}

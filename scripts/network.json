@@ -1,0 +1,20 @@
+{
+  "bc": {
+    "title":"Fraser basin & south coast · BC",
+    "source": "FWA",
+    "groups": "LCHL GUIC DRIR MIDR LSAL CHIR QUES DOGC SALR BBAR HARR STHM UNTH LNRS COTR EUCH MAHD HERR UEUT WILL BRID UCHR MURT TABR ADMS NARC SAJR UFRA SQAM SETN MFRA BONP BIGC CLWR NECR LEUT DEAD MUSK NAZR MORK CHWK USHU BOWR TWAC EUCL UTRE CHES NICL BLAR LFRA THOM CARR TAKL LNIC LTRE LNTH LILL UNRS HORS MCGR STUR TASR FRAN STUL SHUL FRCN CHIL LCHR GRNL SANJ COWN VICT",
+    "tolerance": 42
+  },
+  "ns": {
+    "title":"Halifax & central Nova Scotia",
+    "source": "CHN",
+    "groups": "01EH000 01EJ000 01EK000 01DG000 01DM000",
+    "tolerance": 0.00017
+  },
+  "nb": {
+    "title":"Lower Saint John · New Brunswick",
+    "source": "CHN",
+    "groups": "01AO000 01AP000",
+    "tolerance": 0.0002
+  }
+}

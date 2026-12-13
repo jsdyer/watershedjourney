@@ -1,16 +1,27 @@
 {
-  "id": "coolcode-tool-template",
-  "title": "CoolCode Tool Starter",
-  "description": "A browser-only example that trims lines and removes exact duplicates.",
-  "category": "security",
-  "tags": ["text", "lines", "duplicates"],
-  "icon": "scan-search",
-  "url": "/coolcode-tool-template/",
-  "source": "https://github.com/jsdyer/coolcode-tool-template",
+  "id": "watershedjourney",
+  "title": "Watershed Journey",
+  "description": "Follow mapped streams downstream in British Columbia and the Maritimes. Pick two waterways and discover where their paths meet.",
+  "category": "places",
+  "tags": [
+    "river",
+    "map",
+    "stream",
+    "watershed",
+    "tributary",
+    "Fraser",
+    "confluence",
+    "Sackville",
+    "downstream"
+  ],
+  "icon": "map",
+  "url": "/watershedjourney/",
+  "source": "https://github.com/jsdyer/watershedjourney",
   "hosting": "project",
   "access": "browser",
   "data_info": {
-    "mode": "local",
-    "detail": "The browser reads the text you paste and compares its lines."
+    "mode": "snapshot",
+    "detail": "BC Freshwater Atlas and Canadian Hydrospatial Network line records trace the mapped main flow through selected regions.",
+    "cadence": "Fixed editions of the reviewed network files"
   }
 }
